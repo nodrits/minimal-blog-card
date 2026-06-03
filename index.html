@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A minimalist blog card design showcasing simplicity.">
     <title>Minimal Blog Card</title>
+    
+    <link rel="preload" as="image" href="Cactus.jpg">
+    
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&display=swap" rel="stylesheet">
     
     <style>
@@ -18,6 +22,7 @@
             padding: 20px;
         }
 
+        /* Semantic <main> tag used for landmark */
         .blog-card {
             background: #FFFFFF;
             width: 336px;
@@ -74,8 +79,8 @@
 </head>
 <body>
 
-    <article class="blog-card">
-        <img src="Cactus.jpg" alt="Minimalist cactus" class="card-image">
+    <main class="blog-card">
+        <img src="Cactus.jpg" alt="Minimalist cactus" class="card-image" width="336" height="152">
         
         <div class="card-content">
             <span class="tag">Design</span>
@@ -86,7 +91,7 @@
         <footer>
             Annie Spratt
         </footer>
-    </article>
+    </main>
 
 </body>
 </html>
